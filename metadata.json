@@ -1,0 +1,6 @@
+{
+  "name": "Campus Pulse",
+  "description": "University academic companion for timetables, attendance progress, room availability, and campus transport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
